@@ -55,11 +55,11 @@ cargo run script.mfp  # Run a script
 
 ### Editor Support
 
-A simple syntax highlighting extension for VS Code / VSCodium is available at [`editors/vscode/`](https://github.com/VarunVF/mathfp-rs/tree/main/editors/vscode#mathfp-vs-code-extension). Most editor themes should work alongside with this extension.
+A simple syntax highlighting extension for VS Code / VSCodium is available at [`editors/vscode/`](editors/vscode). Most editor themes should work alongside with this extension.
 
 ## Syntax
 
-The below is an explanation of the language syntax. If you prefer reading code or want more examples, you can find several scripts at [`examples/`](https://github.com/VarunVF/mathfp-rs/tree/main/examples).
+The below is an explanation of the language syntax. If you prefer reading code or want more examples, you can find several scripts at [`examples/`](examples).
 
 ### Variables
 
@@ -143,7 +143,7 @@ take_positive(items)  // [2, 5]
 #### Builtins
 
 Common math functions like `sin` / `sqrt` and several other utilities are built-in and can be used anywhere.
-You can read the full list of builtins at [`src/stdlib.mfp`](https://github.com/VarunVF/mathfp-rs/blob/main/src/stdlib.mfp).
+You can read the full list of builtins at [`src/stdlib.mfp`](src/stdlib.mfp).
 
 ```mathfp
 square := x |-> x * x;
@@ -166,3 +166,12 @@ The [project documentation](https://varunvf.github.io/mathfp-rs) is automaticall
 ```bash
 cargo doc --open
 ```
+
+## License
+
+Licensed under either of
+
+- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE))
+- MIT license ([LICENSE-MIT](LICENSE-MIT))
+
+at your option.
