@@ -33,9 +33,9 @@ jump := target |-> {
 
 jump_if_zero := reg |-> target |-> {
     if reg == REG_A then
-        (if a == 0 then pc = target)
+        (if a == 0 then jump(target))
     else
-        (if b == 0 then pc = target)
+        (if b == 0 then jump(target))
 };
 
 print_state := _ |-> {
